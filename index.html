@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>MyPortfolio</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- FONTS -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <!-- ICONS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<canvas id="particles"></canvas>
+<div class="cursor"></div>
+
+<!-- NAVBAR -->
+<nav>
+    <h2 class="logo">MY PORTFOLIO</h2>
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#achievements">Achievements</a></li>
+    </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+    <div class="hero-text">
+       <p class="intro">Hi, I’m</p>
+
+<h1 class="name">Infant Josel S</h1>
+
+<p class="role">
+    <span id="typing"></span>
+</p>
+
+        <div class="hero-buttons">
+    <button class="glass-btn" onclick="openPopup()">Hire Me</button>
+    <a href="#contact">
+        <button class="glass-btn secondary-btn">Contact Me</button>
+    </a>
+</div>
+
+        <div class="social-icons">
+            <a href="https://www.linkedin.com/in/infantjosel/" target="_blank"><i class="fab fa-linkedin"></i></a>
+            <a href="https://github.com/InfantJoselS" target="_blank"><i class="fab fa-github"></i></a>
+            <a href="https://instagram.com/_josel_28" target="_blank"><i class="fab fa-instagram"></i></a>
+        </div>
+    </div>
+
+    <div class="hero-img">
+        <img src="images/me.jpeg">
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+    <div class="about-img">
+        <img src="images/me.jpeg">
+    </div>
+
+    <div class="about-text">
+        <h2>About Me</h2>
+        <p>
+Hi, I am Infant Josel S, a passionate and creative Web Developer.
+
+<br><br>
+
+I'm currently a second-year Computer Science student at Sathyabama University. I am passionate about software development and enjoy building efficient and user-friendly applications.
+
+<br><br>
+
+I have a strong interest in problem solving and continuously work on improving my technical skills by exploring new technologies and developing projects.
+
+<br><br>
+
+Currently, I am focusing on strengthening my skills:
+
+<br><br>
+
+# HTML, CSS, JavaScript, and Tailwind CSS for front-end development
+
+<br>
+
+# Using Figma for UI/UX designing
+
+<br>
+
+# Creating personal projects and exploring new web technologies to expand my portfolio
+
+</p>
+
+        <a href="InfantJoselSResume.pdf" download>
+            <button class="glass-btn">Download Resume</button>
+        </a>
+    </div>
+</section>
+
+<!-- SKILLS -->
+<section class="skills" id="skills">
+    <h2>Tech Stack</h2>
+
+    <div class="skills-container">
+        <div class="skill-card"><i class="fab fa-html5"></i><p>HTML</p></div>
+        <div class="skill-card"><i class="fab fa-css3-alt"></i><p>CSS</p></div>
+        <div class="skill-card"><i class="fab fa-java"></i><p>Java</p></div>
+        <div class="skill-card"><i class="fab fa-python"></i><p>Python</p></div>
+        <div class="skill-card"><i class="fas fa-code"></i><p>C</p></div>
+        <div class="skill-card"><i class="fas fa-database"></i><p>SQL</p></div>
+    </div>
+</section>
+
+<!-- PROJECTS -->
+<section class="projects" id="projects">
+    <h2>My Projects</h2>
+
+    <div class="projects-container">
+        <div class="project-card">
+            <h3>AI Tutor</h3>
+            <p>24/7 AI learning assistant for students.</p>
+        </div>
+
+        <div class="project-card">
+            <h3>HerLens</h3>
+            <p>Detects fake and morphed images with timestamp verification.</p>
+        </div>
+
+        <div class="project-card">
+            <h3>Blind Assistive Stick</h3>
+            <p>Ultrasonic-based smart stick with vibration alerts.</p>
+        </div>
+    </div>
+</section>
+
+<!-- CERTIFICATIONS (UNCHANGED) -->
+<section class="certifications" id="certifications">
+
+    <h2>Certifications</h2>
+
+    <div class="cert-container">
+
+        <div class="cert-card">
+            <div class="cert-inner">
+                <div class="cert-front">
+                    <h3>Machine Learning</h3>
+                </div>
+                <div class="cert-back">
+                    <img src="images/ml.jpeg">
+                </div>
+            </div>
+        </div>
+
+        <div class="cert-card">
+            <div class="cert-inner">
+                <div class="cert-front">
+                    <h3>SQL & Databases</h3>
+                </div>
+                <div class="cert-back">
+                    <img src="images/sql.jpeg">
+                </div>
+            </div>
+        </div>
+
+        <div class="cert-card">
+            <div class="cert-inner">
+                <div class="cert-front">
+                    <h3>Python</h3>
+                </div>
+                <div class="cert-back">
+                    <img src="images/python.jpeg">
+                </div>
+            </div>
+        </div>
+
+        <div class="cert-card">
+            <div class="cert-inner">
+                <div class="cert-front">
+                    <h3>Java (NPTEL)</h3>
+                </div>
+                <div class="cert-back">
+                    <img src="images/java.jpeg">
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ACHIEVEMENTS (UNCHANGED) -->
+<section class="achievements" id="achievements">
+
+    <h2>Achievements</h2>
+
+    <div class="achievements-container">
+
+       <div class="achievement-card">
+    <div class="achievement-inner">
+
+        <div class="achievement-front">
+            <h3>Technoverse Hackathon</h3>
+            <p>Built AI Tutor – a 24/7 learning assistant for students.</p>
+        </div>
+
+        <div class="achievement-back">
+            <img src="images/technoverse.jpeg">
+        </div>
+
+    </div>
+</div>
+
+<div class="achievement-card">
+    <div class="achievement-inner">
+
+        <div class="achievement-front">
+            <h3>HERA Hackathon</h3>
+            <p>Developed AI Lens for fake image detection.</p>
+        </div>
+
+        <div class="achievement-back">
+            <img src="images/hera.jpeg">
+        </div>
+
+    </div>
+</div>
+
+<div class="achievement-card">
+    <div class="achievement-inner">
+
+        <div class="achievement-front">
+            <h3>Vexora Organizer</h3>
+            <p>Organized hackathon under ACM Student Chapter.</p>
+        </div>
+
+        <div class="achievement-back">
+            <img src="images/vexora.jpeg">
+        </div>
+
+    </div>
+</div>
+
+    </div>
+
+</section>
+
+<!-- POPUP -->
+<div id="popup" class="popup">
+    <div class="popup-content">
+        <h2>Contact Me</h2>
+        <p>Email: infantjosel123@gmail.com</p>
+        <button onclick="closePopup()">Close</button>
+    </div>
+</div>
+
+
+<!-- SCRIPT -->
+<script>
+function openPopup() {
+    document.getElementById("popup").style.display = "flex";
+}
+
+function closePopup() {
+    document.getElementById("popup").style.display = "none";
+}
+
+// typing
+const textArray = [
+    "Web Developer  ",
+    "Software Engineer  ",
+    "Tech Enthusiast  "
+];
+let i = 0, j = 0, isDeleting = false;
+
+function typeEffect() {
+    let current = textArray[i];
+    document.getElementById("typing").textContent = current.substring(0, j);
+
+    if (!isDeleting) j++; else j--;
+
+    if (j === current.length) {
+        isDeleting = true;
+        setTimeout(typeEffect, 1000);
+        return;
+    }
+
+    if (j === 0) {
+        isDeleting = false;
+        i = (i + 1) % textArray.length;
+    }
+
+    setTimeout(typeEffect, isDeleting ? 50 : 100);
+}
+typeEffect();
+</script>
+<section class="contact" id="contact">
+
+    <h2 class="contact-title">Get In Touch</h2>
+
+    <div class="contact-container">
+
+        <!-- LEFT SIDE -->
+        <div class="contact-left">
+            <p class="contact-desc">
+                Let's collaborate! I am always open to discussing exciting projects and new opportunities.
+            </p>
+
+            <p>📧 infantjosel123@gmail.com</p>
+            <p>📞 +91 9791968064</p>
+            <p>📍 Chennai, India</p>
+
+            <div class="social-icons">
+                <a href="https://www.linkedin.com/in/infantjosel/" target="_blank"><i class="fab fa-linkedin"></i></a>
+                <a href="https://github.com/InfantJoselS" target="_blank"><i class="fab fa-github"></i></a>
+                <a href="https://instagram.com/_josel_28" target="_blank"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+
+        <!-- RIGHT SIDE FORM -->
+        <div class="contact-box">
+            <input type="text" id="name" placeholder="Your Name">
+
+<input type="email" id="email" placeholder="Your Email">
+
+<textarea id="message" placeholder="Your Message"></textarea>
+
+<button onclick="sendMail()" class="glass-btn">
+    Send Message
+</button>
+        </div>
+
+    </div>
+
+</section>
+<script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+
+<script>
+(function(){
+    emailjs.init("VkJs7VKO70WwXtwTi");
+})();
+</script>
+<script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+
+<script>
+(function(){
+    emailjs.init("VkJs7VKO70WwXtwTi");
+})();
+
+function sendMail() {
+
+    let params = {
+        name: document.getElementById("name").value,
+        email: document.getElementById("email").value,
+        message: document.getElementById("message").value
+    };
+
+    emailjs.send("service_l9krbph", "template_odib47s", params)
+    .then(() => {
+        alert("✅ Message Sent Successfully!");
+    })
+    .catch(() => {
+        alert("❌ Failed to send message");
+    });
+}
+</script>
+<script>
+const canvas = document.getElementById("particles");
+const ctx = canvas.getContext("2d");
+
+canvas.width = window.innerWidth;
+canvas.height = window.innerHeight;
+
+let particles = [];
+
+for (let i = 0; i < 80; i++) {
+    particles.push({
+        x: Math.random() * canvas.width,
+        y: Math.random() * canvas.height,
+        vx: Math.random() * 1 - 0.5,
+        vy: Math.random() * 1 - 0.5
+    });
+}
+
+function draw() {
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+    particles.forEach(p => {
+        p.x += p.vx;
+        p.y += p.vy;
+
+        ctx.beginPath();
+        ctx.arc(p.x, p.y, 2, 0, Math.PI * 2);
+        ctx.fillStyle = "#00f7ff";
+        ctx.fill();
+
+        particles.forEach(p2 => {
+            let dist = Math.hypot(p.x - p2.x, p.y - p2.y);
+            if (dist < 100) {
+                ctx.beginPath();
+                ctx.moveTo(p.x, p.y);
+                ctx.lineTo(p2.x, p2.y);
+                ctx.strokeStyle = "rgba(0,247,255,0.1)";
+                ctx.stroke();
+            }
+        });
+    });
+
+    requestAnimationFrame(draw);
+}
+
+draw();
+
+window.addEventListener("resize", () => {
+    canvas.width = window.innerWidth;
+    canvas.height = window.innerHeight;
+});
+</script>
+<!-- 🔥 YOUR JS STARTS HERE -->
+<script>
+
+// PARTICLE CODE (paste here)
+const canvas = document.getElementById("particles");
+const ctx = canvas.getContext("2d");
+
+canvas.width = window.innerWidth;
+canvas.height = window.innerHeight;
+
+let particles = [];
+
+for (let i = 0; i < 80; i++) {
+    particles.push({
+        x: Math.random() * canvas.width,
+        y: Math.random() * canvas.height,
+        vx: Math.random() * 1 - 0.5,
+        vy: Math.random() * 1 - 0.5
+    });
+}
+
+function draw() {
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+    particles.forEach(p => {
+        p.x += p.vx;
+        p.y += p.vy;
+
+        ctx.beginPath();
+        ctx.arc(p.x, p.y, 2, 0, Math.PI * 2);
+        ctx.fillStyle = "#00f7ff";
+        ctx.fill();
+
+        particles.forEach(p2 => {
+            let dist = Math.hypot(p.x - p2.x, p.y - p2.y);
+            if (dist < 100) {
+                ctx.beginPath();
+                ctx.moveTo(p.x, p.y);
+                ctx.lineTo(p2.x, p2.y);
+                ctx.strokeStyle = "rgba(0,247,255,0.1)";
+                ctx.stroke();
+            }
+        });
+    });
+
+    requestAnimationFrame(draw);
+}
+
+draw();
+
+</script>
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 Infant Josel S</p>
+</footer>
+
+<!-- 🔥 YOUR JS ENDS HERE -->
+
+</body>
+</html>
